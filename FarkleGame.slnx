@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FarkleGame.vcxproj" Id="f0fb1542-1162-4a35-a30c-60d9a8ed4e68" />
+</Solution>
